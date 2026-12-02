@@ -40,8 +40,7 @@ INE Security · Nov 2026<br>
 
 ### `04` / latest writing
 
-<!-- BLOG-POST-LIST:START -->
-- [PHP2Shell: PHP'nin Çekirdeğindeki İki Kritik Açık](https://blog.yasinkaratoprak.com/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026
+<!-- BLOG-POST-LIST:START -->- [PHP2Shell: PHP&#39;nin Çekirdeğindeki İki Kritik Açık](https://blog.yasinkaratoprak.com/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026 
 <!-- BLOG-POST-LIST:END -->
 
 ### `05` / talks

@@ -40,7 +40,8 @@ INE Security · Nov 2026<br>
 
 ### `04` / latest writing
 
-<!-- BLOG-POST-LIST:START -->- [[TR] EJPTv2 Sertifikası ve Hazırlık Süreci Hakkında Deneyimlerim](https://blog.yasinkaratoprak.com/tr-ejptv2-sertifikasi-ve-hazirlik-sureci-hakkinda-deneyimlerim/) · Dec 3, 2026 
+<!-- BLOG-POST-LIST:START -->- [[TR] HSD SQLi Workshop Lab Writeup](https://blog.yasinkaratoprak.com/tr-hsd-sqli-workshop-lab-writeup/) · Dec 8, 2026 
+- [[TR] EJPTv2 Sertifikası ve Hazırlık Süreci Hakkında Deneyimlerim](https://blog.yasinkaratoprak.com/tr-ejptv2-sertifikasi-ve-hazirlik-sureci-hakkinda-deneyimlerim/) · Dec 3, 2026 
 - [[TR] PHP2Shell: PHP&#39;nin Çekirdeğindeki İki Kritik Açık](https://blog.yasinkaratoprak.com/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026 
 <!-- BLOG-POST-LIST:END -->
 

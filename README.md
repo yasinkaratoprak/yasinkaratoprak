@@ -17,6 +17,8 @@ Computer Engineering student at Yaşar University, into computer security since 
 I focus on **web application security** and **penetration testing**, with a growing interest in
 network security and AI security. I build open-source security tools and write about what I learn.
 
+**Toolbox:** Burp Suite · Kali · Nmap — Java · Rust · Python · PHP · Bash
+
 ### `02` / credentials
 
 <a href="https://certs.ine.com/576ed399-4b61-49e6-8e04-3493c91d7d82"><img src="assets/ejpt.png" alt="eJPT" height="90" align="left"></a>
@@ -38,28 +40,18 @@ INE Security · Nov 2026<br>
 | [**Repoverse**](https://repoverse.yasinkaratoprak.com/) | Generates a setup script for a fresh machine (apt, pacman, yay, brew…). `Web` |
 | [**tokyo-night-kde**](https://github.com/yasinkaratoprak/tokyo-night-kde) | Tokyo Night theme pack for KDE Plasma 6. `Shell` |
 
-### `04` / latest writing
+<!-- BLOG-POST-LIST:START -->
+### `04` / last 3 posts
 
-<!-- BLOG-POST-LIST:START -->- [[TR] HSD SQLi Workshop Lab Writeup](https://blog.yasinkaratoprak.com/tr-hsd-sqli-workshop-lab-writeup/) · Dec 8, 2026 
-- [[TR] EJPTv2 Sertifikası ve Hazırlık Süreci Hakkında Deneyimlerim](https://blog.yasinkaratoprak.com/tr-ejptv2-sertifikasi-ve-hazirlik-sureci-hakkinda-deneyimlerim/) · Dec 3, 2026 
-- [[TR] PHP2Shell: PHP&#39;nin Çekirdeğindeki İki Kritik Açık](https://blog.yasinkaratoprak.com/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026 
+- [\[TR\] HSD SQLi Workshop Lab Writeup](https://blog.yasinkaratoprak.com/tr-hsd-sqli-workshop-lab-writeup/) · Dec 8, 2026
+- [\[TR\] EJPTv2 Sertifikası ve Hazırlık Süreci Hakkında Deneyimlerim](https://blog.yasinkaratoprak.com/tr-ejptv2-sertifikasi-ve-hazirlik-sureci-hakkinda-deneyimlerim/) · Dec 3, 2026
+- [\[TR\] PHP2Shell: PHP'nin Çekirdeğindeki İki Kritik Açık](https://blog.yasinkaratoprak.com/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026
 <!-- BLOG-POST-LIST:END -->
 
 ### `05` / talks
 
+- **SQL Injection Workshop** — hands-on lab with 3 guided challenges and a final CTF · HSD · Dec 2026 · [lab](https://github.com/yasinkaratoprak/sqli-lab) · [writeup](https://blog.yasinkaratoprak.com/tr-hsd-sqli-workshop-lab-writeup/)
 - **IDOR Workshop** — detection and analysis of IDOR vulnerabilities · Yaşar University Cybersecurity Society · Apr 2026
-
-### `06` / toolbox
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-191b1f?style=flat-square&logo=burpsuite&logoColor=f5f5f5)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-191b1f?style=flat-square&logo=kalilinux&logoColor=f5f5f5)
-![Nmap](https://img.shields.io/badge/Nmap-191b1f?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-191b1f?style=flat-square&logo=linux&logoColor=f5f5f5)
-![Java](https://img.shields.io/badge/Java-191b1f?style=flat-square&logo=openjdk&logoColor=f5f5f5)
-![Rust](https://img.shields.io/badge/Rust-191b1f?style=flat-square&logo=rust&logoColor=f5f5f5)
-![Python](https://img.shields.io/badge/Python-191b1f?style=flat-square&logo=python&logoColor=f5f5f5)
-![PHP](https://img.shields.io/badge/PHP-191b1f?style=flat-square&logo=php&logoColor=f5f5f5)
-![Bash](https://img.shields.io/badge/Bash-191b1f?style=flat-square&logo=gnubash&logoColor=f5f5f5)
 
 ---
 

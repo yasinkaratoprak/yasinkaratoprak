@@ -55,4 +55,4 @@ INE Security · Nov 2026<br>
 
 ---
 
-<sub>Get in touch through the <a href="https://yasinkaratoprak.com/#contact">contact form</a> or on <a href="https://www.linkedin.com/in/yasin-karatoprak">LinkedIn</a>.</sub>
+<sub>Get in touch at <a href="mailto:contact@yasinkaratoprak.com">contact@yasinkaratoprak.com</a>, through the <a href="https://yasinkaratoprak.com/#contact">contact form</a> or on <a href="https://www.linkedin.com/in/yasin-karatoprak">LinkedIn</a>.</sub>

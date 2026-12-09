@@ -5,9 +5,9 @@
 > Exploring how systems work, break, and can be made more secure.
 
 [![Website](https://img.shields.io/badge/yasinkaratoprak.com-191b1f?style=flat-square&logo=astro&logoColor=f5f5f5)](https://yasinkaratoprak.com)
-[![Blog](https://img.shields.io/badge/blog-191b1f?style=flat-square&logo=ghost&logoColor=f5f5f5)](https://blog.yasinkaratoprak.com)
+[![Blog](https://img.shields.io/badge/blog-191b1f?style=flat-square&logo=ghost&logoColor=f5f5f5)](https://yasinkaratoprak.com/blog)
 [![LinkedIn](https://img.shields.io/badge/linkedin-191b1f?style=flat-square&logo=linkedin&logoColor=f5f5f5)](https://www.linkedin.com/in/yasin-karatoprak)
-[![RSS](https://img.shields.io/badge/rss-191b1f?style=flat-square&logo=rss&logoColor=f5f5f5)](https://blog.yasinkaratoprak.com/rss/)
+[![RSS](https://img.shields.io/badge/rss-191b1f?style=flat-square&logo=rss&logoColor=f5f5f5)](https://yasinkaratoprak.com/blog/rss/)
 
 ---
 
@@ -43,14 +43,14 @@ INE Security · Nov 2026<br>
 <!-- BLOG-POST-LIST:START -->
 ### `04` / last 3 posts
 
-- [\[TR\] HSD SQLi Workshop Lab Writeup](https://blog.yasinkaratoprak.com/tr-hsd-sqli-workshop-lab-writeup/) · Dec 8, 2026
-- [\[TR\] EJPTv2 Sertifikası ve Hazırlık Süreci Hakkında Deneyimlerim](https://blog.yasinkaratoprak.com/tr-ejptv2-sertifikasi-ve-hazirlik-sureci-hakkinda-deneyimlerim/) · Dec 3, 2026
-- [\[TR\] PHP2Shell: PHP'nin Çekirdeğindeki İki Kritik Açık](https://blog.yasinkaratoprak.com/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026
+- [\[TR\] HSD SQLi Workshop Lab Writeup](https://yasinkaratoprak.com/blog/tr-hsd-sqli-workshop-lab-writeup/) · Dec 8, 2026
+- [\[TR\] EJPTv2 Sertifikası ve Hazırlık Süreci Hakkında Deneyimlerim](https://yasinkaratoprak.com/blog/tr-ejptv2-sertifikasi-ve-hazirlik-sureci-hakkinda-deneyimlerim/) · Dec 3, 2026
+- [\[TR\] PHP2Shell: PHP'nin Çekirdeğindeki İki Kritik Açık](https://yasinkaratoprak.com/blog/php2shell-phpnin-cekirdegindeki-iki-kritik-acik/) · Oct 22, 2026
 <!-- BLOG-POST-LIST:END -->
 
 ### `05` / talks
 
-- **SQL Injection Workshop** — hands-on lab with 3 guided challenges and a final CTF · HSD · Dec 2026 · [lab](https://github.com/yasinkaratoprak/sqli-lab) · [writeup](https://blog.yasinkaratoprak.com/tr-hsd-sqli-workshop-lab-writeup/)
+- **SQL Injection Workshop** — hands-on lab with 3 guided challenges and a final CTF · HSD · Dec 2026 · [lab](https://github.com/yasinkaratoprak/sqli-lab) · [writeup](https://yasinkaratoprak.com/blog/tr-hsd-sqli-workshop-lab-writeup/)
 - **IDOR Workshop** — detection and analysis of IDOR vulnerabilities · Yaşar University Cybersecurity Society · Apr 2026
 
 ---

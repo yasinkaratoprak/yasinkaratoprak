@@ -12,7 +12,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-FEED = "https://blog.yasinkaratoprak.com/rss/"
+FEED = "https://yasinkaratoprak.com/blog/rss/"
 MAX_POSTS = 5
 README = Path(__file__).resolve().parents[2] / "README.md"
 START = "<!-- BLOG-POST-LIST:START -->"

@@ -13,7 +13,7 @@
 
 ### `01` / whoami
 
-Computer Engineering student at Yaşar University, into computer security since I was 16.
+Computer Engineering student at Yaşar University, into computer security since high school.
 I focus on **web application security** and **penetration testing**, with a growing interest in
 network security and AI security. I build open-source security tools and write about what I learn.
 

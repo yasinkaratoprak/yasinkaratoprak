@@ -15,7 +15,7 @@
 
 Computer Engineering student at Yaşar University, into computer security since high school.
 I focus on **web application security** and **penetration testing**, with a growing interest in
-network security and AI security. I build open-source security tools and write about what I learn.
+AI/ML security. I build open-source security tools and write about what I learn.
 
 **Toolbox:** Burp Suite · Kali · Nmap — Java · Rust · Python · PHP · Bash
 

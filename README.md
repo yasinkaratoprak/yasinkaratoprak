@@ -7,7 +7,7 @@
 [![Website](https://img.shields.io/badge/yasinkaratoprak.com-191b1f?style=flat-square&logo=astro&logoColor=f5f5f5)](https://yasinkaratoprak.com)
 [![Blog](https://img.shields.io/badge/blog-191b1f?style=flat-square&logo=ghost&logoColor=f5f5f5)](https://yasinkaratoprak.com/blog)
 [![LinkedIn](https://img.shields.io/badge/linkedin-191b1f?style=flat-square&logo=linkedin&logoColor=f5f5f5)](https://www.linkedin.com/in/yasin-karatoprak)
-[![RSS](https://img.shields.io/badge/rss-191b1f?style=flat-square&logo=rss&logoColor=f5f5f5)](https://yasinkaratoprak.com/blog/rss/)
+[![RSS](https://img.shields.io/badge/rss-191b1f?style=flat-square&logo=rss&logoColor=f5f5f5)](https://yasinkaratoprak.com/blog/rss-feed/)
 
 ---
 
